@@ -64,5 +64,123 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Clicksora is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://www.clicksora.com
+Clicksora provides click fraud protection software for advertisers on Google, Meta, TikTok, LinkedIn, and Microsoft Ads. It scores every paid click as the page loads, blocks fraudulent traffic, and automatically adds IP exclusions to ad accounts. Features include session replay, heatmaps, traffic analytics, and real‑time fraud detection, helping businesses prevent wasted ad spend and improve campaign ROI.
+
+**Areas:** Company · Advertising · Fraud Prevention · Click Analytics · SaaS
+
+## Clicksora on APIs.io
+
+Everything profiled for Clicksora is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/clicksora-com/](https://apis.io/providers/clicksora-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Clicksora API](https://apis.io/apis/clicksora-com/clicksora-com-api/) — Clicksora API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-07); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [GetApiV1DomainsResponse](https://apis.io/schemas/clicksora-com/clicksora-com-get-api-v1-domains-response/)
+- [GetDomainsResponse](https://apis.io/schemas/clicksora-com/clicksora-com-get-domains-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Clicksora Com Context](https://apis.io/jsonld/clicksora-com/clicksora-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Clicksora API Rules](https://apis.io/rules/clicksora-com/clicksora-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Clicksora Domain Security](https://apis.io/security/clicksora-com/clicksora-com-domain-security/)
+- [Clicksora Trust Center](https://apis.io/security/clicksora-com/clicksora-com-trust-center/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Clicksora Plans Pricing](https://apis.io/plans/clicksora-com/clicksora-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.clicksora.com)
+- [Documentation](https://www.clicksora.com/docs/api)
+- [Pricing](https://www.clicksora.com/pricing)
+- [Changelog](https://www.clicksora.com/changelog)
+- [Security](https://www.clicksora.com/security)
+- [Compliance](https://www.clicksora.com/security)
+- [Terms of service](https://www.clicksora.com/terms)
+- [Privacy policy](https://www.clicksora.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 51.4** — developing · rubric 0.30.0 · scored 2026-12-08
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 55.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 23.8 |
+| Developer ergonomics | 9.5 |
+| Access clarity | 71.9 |
+
+**Agent readiness 20.2** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 23.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/clicksora-com/](https://apis.io/providers/clicksora-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Clicksora: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/clicksora-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
